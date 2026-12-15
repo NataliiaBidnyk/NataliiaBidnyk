@@ -7,9 +7,9 @@ website and product performance, and worked in international teams.
 I like digging into why a number changed and explaining it clearly.
 
 ### Tools
-**Data & querying:** SQL (BigQuery, Databricks), Python (pandas)
-**Visualization & BI:** Power BI (DAX), Looker Studio, Adobe Analytics
-**Other tools:** Excel, Google Sheets, Jupyter Notebook, Jira, Confluence, Git/GitHub
+- **Data & querying:** SQL (BigQuery, Databricks), Python (pandas)
+- **Visualization & BI:** Power BI (DAX), Looker Studio, Adobe Analytics
+- **Other tools:** Excel, Google Sheets, Jupyter Notebook, Jira, Confluence, Git/GitHub
 
 ### Projects
 | Project | Business question | Tools |
