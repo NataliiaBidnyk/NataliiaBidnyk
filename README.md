@@ -1,8 +1,6 @@
 ## Hi, I'm Nataliia 👋
 
 I'm a Data Analyst with a background in economics, company research and customer service.
-I've researched company ownership and sanctions, built dashboards and reports on
-website and product performance, and worked in international teams.
 
 I like digging into why a number changed and explaining it clearly.
 
