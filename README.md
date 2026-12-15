@@ -17,7 +17,7 @@ SQL (BigQuery, Databricks) · Power BI (DAX) · Looker Studio · Excel / Google 
 | [Sales & Transactions Report](https://github.com/NataliiaBidnyk/data-analytics-portfolio) | How do sales and declined transactions differ by country? | Power BI |
 
 ### Languages
-English · Spanish (advanced) · Ukrainian
+English · Spanish · Ukrainian
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/nataliabidnyk)
