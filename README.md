@@ -12,7 +12,7 @@ I like digging into why a number changed and explaining it clearly.
 ### Projects
 | Project | Business question | Tools |
 |---|---|---|
-| [Telco Customer Churn Analysis]([https://github.com/NataliiaBidnyk/data-analytics-portfolio](https://github.com/NataliiaBidnyk/data-analytics-portfolio/tree/main/projects/telco-churn)) | Which customers leave, and how much monthly revenue is at risk? | Python, pandas |
+| [Telco Customer Churn Analysis]((https://github.com/NataliiaBidnyk/data-analytics-portfolio/tree/main/projects/telco-churn) | Which customers leave, and how much monthly revenue is at risk? | Python, pandas |
 | [Olist Delivery Performance](https://github.com/NataliiaBidnyk/data-analytics-portfolio) | Where do late deliveries lose time: payment, seller or carrier? | Databricks SQL, Power BI |
 | [Sales & Transactions Report](https://github.com/NataliiaBidnyk/data-analytics-portfolio) | How do sales and declined transactions differ by country? | Power BI |
 
