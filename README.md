@@ -1,19 +1,16 @@
 ## Hi, I'm Nataliia 👋
 
-I'm a Data Analyst with a background in economics, company research and customer service.
-
-I like digging into why a number changed and explaining it clearly.
+Data Analyst with hands-on experience owning reporting processes end-to-end — from data validation and issue resolution to automated delivery — using SQL, Power BI, and BigQuery. Passionate about automation and improving reporting workflows. Skilled at translating business needs into clear analytical solutions, and a collaborative team player who thrives in multicultural, cross-functional environments.
 
 ### Tools
-- **Data & querying:** SQL (BigQuery, Databricks), Python (pandas)
-- **Visualization & BI:** Power BI (DAX), Looker Studio, Adobe Analytics
-- **Other tools:** Excel, Google Sheets, Jupyter Notebook, Jira, Confluence, Git/GitHub
+- **Data querying & transformation:** SQL (BigQuery, Databricks), Python (pandas, matplotlib, Jupyter Notebook)
+- **Data visualization & BI:** Power BI (DAX, Power Query), Looker Studio, Adobe Analytics
 
 ### Projects
 | Project | Business question | Tools |
 |---|---|---|
 | [Telco Customer Churn Analysis](https://github.com/NataliiaBidnyk/data-analytics-portfolio/tree/main/telco-churn) | Which customers are most likely to leave, and how much revenue does churn cost? | Python (pandas, matplotlib, seaborn, SciPy) |
-| [Olist Delivery Performance Review](https://github.com/NataliiaBidnyk/data-analytics-portfolio/tree/main/olist-delivery-performance) | Where do late deliveries lose time: payment, seller or carrier? | Databricks SQL, Power BI |
+| [Olist Delivery Performance Review](https://github.com/NataliiaBidnyk/data-analytics-portfolio/tree/main/olist-delivery-performance) | Did we meet the on-time target, and where do late deliveries lose time: seller or carrier? | Databricks SQL, Power BI |
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/nataliabidnyk)
