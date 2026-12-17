@@ -4,7 +4,7 @@ Data Analyst with hands-on experience owning reporting processes end-to-end — 
 
 ### Tools
 - **Data querying & transformation:** SQL (BigQuery, Databricks), Python (pandas, matplotlib, Jupyter Notebook)
-- **Data visualization & BI:** Power BI (DAX, Power Query), Looker Studio, Adobe Analytics
+- **Data visualization & BI:** Power BI (DAX, Power Query), Looker Studio
 
 ### Projects
 | Project | Business question | Tools |
